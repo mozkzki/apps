@@ -13,6 +13,8 @@ Please refer to the privacy policy of the third party service provider below for
 * Google AdMob
 * Google Analytics for Firebase
 
+In regions where consent is required by law, such as the United Kingdom, Switzerland, Norway and Iceland, the app shows Google's consent form when you first open it and asks for your consent to the use of information for advertising. You can change your choice at any time from the app's settings screen.
+
 In addition, in the support of this application, we may collect your e-mail address and inquiry details. We will use this information to reply to inquiries and improve the quality of this application.
 
 **Log Data**
