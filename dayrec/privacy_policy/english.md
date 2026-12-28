@@ -14,6 +14,8 @@ Please refer to the privacy policy of the third-party service provider below for
 
 * Google AdMob
 
+In regions where consent is required by law, such as the European Economic Area, the United Kingdom and Switzerland, the app shows Google's consent form when you first open it and asks for your consent to the use of information for advertising. You can change your choice at any time from the app's settings screen.
+
 **Data Storage**
 
 Data recorded in this app (daily records, settings, etc.) is stored locally on your device. It is not transmitted to our servers. The backup feature allows you to export and import your data at your discretion.
